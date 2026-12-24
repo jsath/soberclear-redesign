@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import CopyrightYear from "./copyright-year";
 
 const CALENDLY_URL = "https://calendly.com/soberclear";
 
@@ -454,7 +455,7 @@ export default function Home() {
               <a href="#" className="hover:text-pearl transition-colors">Contact</a>
             </div>
             <div className="text-sm text-smoke">
-              © 2025 Soberclear. All rights reserved.
+              © <CopyrightYear /> Soberclear. All rights reserved.
             </div>
           </div>
           <p className="text-xs text-smoke/50 text-center mt-8 max-w-3xl mx-auto">
